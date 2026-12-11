@@ -1,0 +1,19 @@
+Function Main
+    Declare Integer username, password, attempts, com4402, correct, student, user
+    Declare String correctUser
+    Declare String correctPass
+
+    Assign correctUser = "student"
+    Assign correctPass = "com4402"
+    Assign attempts = 0
+    Output "Enter Username"
+    Input username
+    If username = student
+        Output "Enter password"
+        If password = com4402
+            Output "correct credentials"
+        Else
+            Output "password is incorrect"
+        End
+    End
+End

@@ -1,0 +1,31 @@
+Function Main
+    Declare Integer score
+    Declare String Array Grade[5]
+
+    Assign Grade[0] = "A"
+    Assign Grade[1] = "B"
+    Assign Grade[2] = "C"
+    Assign Grade[3] = "D"
+    Assign Grade[4] = "Fail"
+    Output "Input score"
+    Input score
+    If score >= 80
+        Output Grade[0]
+    Else
+        If score >= 70
+            Output Grade[1]
+        Else
+            If score >= 60
+                Output Grade[2]
+            Else
+                If score>= 50
+                    Output Grade[3]
+                Else
+                    If score< 50
+                        Output Grade[4]
+                    End
+                End
+            End
+        End
+    End
+End

@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="login system"/>
+        <attribute name="authors" value="jkw1crt"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 11:54:59 AM"/>
+        <attribute name="created" value="amt3MWNydDtBTVREMjA0LTA1OzIwMjYtMTItMTE7MTA6NDk6NDUgQU07MjU2Nw=="/>
+        <attribute name="edited" value="amt3MWNydDtBTVREMjA0LTA1OzIwMjYtMTItMTE7MTE6NTQ6NTkgQU07MTsyNjc3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="username, password, attempts, com4402, correct, student, user" type="Integer" array="False" size=""/>
+            <declare name="correctUser" type="String" array="False" size=""/>
+            <declare name="correctPass" type="String" array="False" size=""/>
+            <assign variable="correctUser" expression="&quot;student&quot;"/>
+            <assign variable="correctPass" expression="&quot;com4402&quot;"/>
+            <assign variable="attempts" expression="0"/>
+            <output expression="&quot;Enter Username&quot;" newline="True"/>
+            <input variable="username"/>
+            <if expression="username = student">
+                <then>
+                    <output expression="&quot;Enter password&quot;" newline="True"/>
+                    <if expression="password = com4402">
+                        <then>
+                            <output expression="&quot;correct credentials&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;password is incorrect&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="shopping cart"/>
+        <attribute name="authors" value="JackW"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 10:09:39 PM"/>
+        <attribute name="created" value="SmFja1c7TEFQVE9QLUdOS1NGVlEwOzIwMjYtMTItMTU7MTA6MDU6MzkgUE07Mjg0Ng=="/>
+        <attribute name="edited" value="SmFja1c7TEFQVE9QLUdOS1NGVlEwOzIwMjYtMTItMTU7MTA6MDk6MzkgUE07MTsyOTU4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="price, total" type="Real" array="False" size=""/>
+            <assign variable="total" expression="0"/>
+            <output expression="&quot;Enter an item price (0 to finish)&quot;" newline="True"/>
+            <input variable="price"/>
+            <while expression="price != 0">
+                <assign variable="total" expression="total + price"/>
+                <output expression="&quot;Enter the next price (0 to finish)&quot;" newline="True"/>
+                <input variable="price"/>
+            </while>
+            <if expression="total &gt; 100">
+                <then>
+                    <assign variable="total" expression="total * 0.9"/>
+                    <output expression="&quot;You got a 10% discount!&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="&quot;Amount to pay: $&quot; &amp; total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
